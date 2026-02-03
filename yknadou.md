@@ -1,0 +1,1 @@
+**Full Name:** Yed Karl Nathanael Adou**Student ID:** 117879254**Email:** yknadou@myseneca.ca## Difference between Merge and Pull RequestA Git Merge is a command used to combine two branches locally. A GitHub Pull Request is a github feature used to review and approve changes before they are officially merged into the main project.
